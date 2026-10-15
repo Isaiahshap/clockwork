@@ -2,6 +2,8 @@
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -41,37 +43,12 @@ export default function BlogPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork5.webp"
-            alt="Clockwork BJJ Blog"
-            fill
-            priority
-            className="object-cover"
-          />
-          
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-          
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.div
-              className="text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider mb-4">
-                CLOCKWORK BLOG
-              </h1>
-              <p className="font-montserrat text-lg md:text-xl text-white/90 max-w-2xl mx-auto px-4">
-                Insights, techniques, and stories from the mat
-              </p>
-            </motion.div>
-          </div>
-        </section>
+        <PageHero
+          title="CLOCKWORK BLOG"
+          imageSrc="/images/Clockwork5.webp"
+          imageAlt="Clockwork BJJ Blog"
+          subtitle="Insights, techniques, and stories from the mat"
+        />
 
         {/* Blog Posts Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -210,18 +187,8 @@ export default function BlogPage() {
                 Join our community and experience the precision, technique, and camaraderie that define Clockwork BJJ.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link 
-                  href="/free-trial" 
-                  className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                >
-                  START FREE CLASS
-                </Link>
-                <Link 
-                  href="/contact" 
-                  className="font-bebas inline-block bg-transparent text-white border border-white px-8 py-4 text-xl tracking-wider hover:bg-white/10 transition-colors duration-200"
-                >
-                  CONTACT US
-                </Link>
+                <Button href="/free-trial" variant="solid">START FREE CLASS</Button>
+                <Button href="/contact" variant="outline">CONTACT US</Button>
               </div>
             </motion.div>
           )}

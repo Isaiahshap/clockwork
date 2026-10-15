@@ -2,6 +2,8 @@
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 
@@ -74,20 +76,11 @@ export default function ReviewsPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section */}
-        <section 
-          className="relative h-[40vh] w-full overflow-hidden bg-gradient-to-br from-black via-zinc-800 to-zinc-950 flex items-center justify-center" 
-          style={{ marginTop: 'var(--navbar-height)' }}
-        >
-          <motion.h1 
-            className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center px-4"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            STUDENT REVIEWS
-          </motion.h1>
-        </section>
+        <PageHero
+          title="STUDENT REVIEWS"
+          imageSrc="/images/Clockwork1.webp"
+          imageAlt="Clockwork BJJ student community"
+        />
 
         {/* Reviews Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -159,12 +152,9 @@ export default function ReviewsPage() {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.5 }}
                 >
-                  <button
-                    onClick={() => setDisplayCount(prev => prev + 50)}
-                    className="font-bebas bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                  >
+                  <Button onClick={() => setDisplayCount(prev => prev + 50)}>
                     LOAD MORE REVIEWS
-                  </button>
+                  </Button>
                   <p className="font-montserrat text-sm text-gray-500 mt-4">
                     Showing {displayCount} of {reviews.length} reviews
                   </p>

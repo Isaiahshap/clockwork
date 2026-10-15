@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 export default function BootcampBanner() {
   return (
@@ -14,14 +14,11 @@ export default function BootcampBanner() {
       >
         <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-4 text-center">
           <p className="font-bebas text-sm md:text-base lg:text-lg text-white/90 tracking-wide">
-            <span className="block md:inline">OCTOBER BOOTCAMP STARTS OCTOBER 6TH</span>
+            <span className="block md:inline">NOVEMBER BOOTCAMP STARTS NOVEMBER 3RD</span>
           </p>
-          <Link
-            href="/bootcamp"
-            className="font-bebas inline-block bg-white/10 text-white px-4 py-1.5 md:px-6 md:py-2 text-xs md:text-sm lg:text-base tracking-wider hover:bg-white/20 transition-all duration-300 border border-white/30 whitespace-nowrap"
-          >
+          <Button href="/bootcamp" variant="red" size="xs">
             SIGN UP NOW
-          </Link>
+          </Button>
         </div>
       </motion.div>
     </section>

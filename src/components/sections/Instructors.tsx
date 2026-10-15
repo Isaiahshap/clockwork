@@ -1,8 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
 import Image from 'next/image';
+import Button from '@/components/ui/Button';
 
 export default function Instructors() {
   return (
@@ -82,12 +82,7 @@ export default function Instructors() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <Link 
-              href="/instructors"
-              className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-            >
-              MEET OUR TEAM
-            </Link>
+            <Button href="/instructors">MEET OUR TEAM</Button>
           </motion.div>
         </div>
       </div>

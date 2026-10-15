@@ -3,9 +3,10 @@
 import { useState, useRef, useEffect } from 'react';
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
 
 export default function FreeTrialPage() {
   const [activeTab, setActiveTab] = useState<'adults' | 'kids'>('adults');
@@ -137,32 +138,11 @@ export default function FreeTrialPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section - 40vh with large text */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork10.webp"
-            alt="Clockwork BJJ Free Trial"
-            fill
-            priority
-            className="object-cover"
-          />
-
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              FREE TRIAL SIGN UP
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="FREE TRIAL SIGN UP"
+          imageSrc="/images/Clockwork10.webp"
+          imageAlt="Clockwork BJJ Free Trial"
+        />
 
         {/* Main Content Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -423,9 +403,9 @@ export default function FreeTrialPage() {
                     </div>
                   </div>
                   <div className="p-8">
-                    <h3 className="font-bebas text-2xl mb-4 tracking-wide">OCTOBER BOOTCAMP — STARTS OCTOBER 6TH</h3>
+                    <h3 className="font-bebas text-2xl mb-4 tracking-wide">NOVEMBER BOOTCAMP — STARTS NOVEMBER 3RD</h3>
                     <p className="font-montserrat mb-6">
-                      Looking for a structured introduction to BJJ? Our October 4-week Beginners Bootcamp starts October 6th at 7:30 PM and includes:
+                      Looking for a structured introduction to BJJ? Our November 4-week Beginners Bootcamp starts November 3rd at 7:30 PM and includes:
                     </p>
                     <ul className="space-y-3 mb-6">
                       <li className="flex items-center">
@@ -448,12 +428,7 @@ export default function FreeTrialPage() {
                       </li>
                     </ul>
                     <div className="flex justify-center md:justify-start">
-                      <Link
-                        href="/bootcamp"
-                        className="font-bebas inline-block bg-white text-black px-6 py-3 text-lg tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                      >
-                        LEARN MORE
-                      </Link>
+                      <Button href="/bootcamp" size="sm">LEARN MORE</Button>
                     </div>
                   </div>
                 </div>

@@ -3,6 +3,8 @@
 import { useState } from 'react';
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -207,32 +209,11 @@ export default function FAQPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork2.webp"
-            alt="Clockwork BJJ New York City"
-            fill
-            priority
-            className="object-cover"
-          />
-          
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-          
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1 
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              FREQUENTLY ASKED QUESTIONS
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="FREQUENTLY ASKED QUESTIONS"
+          imageSrc="/images/Clockwork2.webp"
+          imageAlt="Clockwork BJJ New York City"
+        />
 
         {/* Main Content Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -403,18 +384,8 @@ export default function FAQPage() {
                     Your first class is on us – come see why we&apos;re one of the most respected BJJ academies in NYC.
                   </p>
                   <div className="flex flex-wrap gap-4">
-                    <Link
-                      href="/free-trial"
-                      className="font-bebas inline-block bg-white text-black px-6 py-3 text-lg tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                    >
-                      START FREE TRIAL
-                    </Link>
-                    <Link
-                      href="/contact"
-                      className="font-bebas inline-block border border-white px-6 py-3 text-lg tracking-wider hover:bg-white hover:text-black transition-colors duration-200"
-                    >
-                      CONTACT US
-                    </Link>
+                    <Button href="/free-trial" size="sm">START FREE TRIAL</Button>
+                    <Button href="/contact" variant="outline" size="sm">CONTACT US</Button>
                   </div>
                 </div>
                 <div className="relative h-64 md:h-auto">
@@ -491,12 +462,7 @@ export default function FAQPage() {
                 650 Broadway, 2nd Floor New York City, NY 10012
               </p>
               <div className="mt-8 flex justify-center">
-                <Link
-                  href="/free-trial"
-                  className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                >
-                  START YOUR BJJ JOURNEY TODAY
-                </Link>
+                <Button href="/free-trial" variant="solid">START YOUR BJJ JOURNEY TODAY</Button>
               </div>
             </motion.div>
           </div>

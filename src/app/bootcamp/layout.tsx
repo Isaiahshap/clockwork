@@ -1,14 +1,14 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'BJJ Bootcamp | October 6 | Clockwork BJJ NYC',
+  title: 'BJJ Bootcamp | November 3 | Clockwork BJJ NYC',
   description:
-    "October Beginners Bootcamp starts October 6th at 7:30 PM at Clockwork BJJ NYC. Secure your spot in our 4-week intro to BJJ.",
+    "November Beginners Bootcamp starts November 3rd at 7:30 PM at Clockwork BJJ NYC. Secure your spot in our 4-week intro to BJJ.",
   keywords: ['bjj bootcamp nyc', 'brazilian jiu jitsu intensive training', 'clockwork bjj bootcamp', 'bjj workshop manhattan', 'intensive martial arts training nyc'],
   openGraph: {
-    title: 'BJJ Bootcamp — October 6 | Clockwork NYC',
+    title: 'BJJ Bootcamp — November 3 | Clockwork NYC',
     description:
-      'October bootcamp kicks off October 6th at 7:30 PM — beginner-friendly 4-week course with uniform included.',
+      'November bootcamp kicks off November 3rd at 7:30 PM — beginner-friendly 4-week course with uniform included.',
     type: 'website',
     locale: 'en_US',
     siteName: 'Clockwork Brazilian Jiu-Jitsu',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BJJ Bootcamp — October 6 | Clockwork NYC',
+    title: 'BJJ Bootcamp — November 3 | Clockwork NYC',
     description:
-      'October bootcamp October 6th at 7:30 PM — 4-week beginners course at Clockwork BJJ.',
+      'November bootcamp November 3rd at 7:30 PM — 4-week beginners course at Clockwork BJJ.',
     images: ['/images/hero-bg3.webp']
   },
   alternates: {
@@ -59,8 +59,8 @@ export default function BootcampLayout({
             "@context": "https://schema.org",
             "@type": "Event",
             "name": "Brazilian Jiu-Jitsu Bootcamp",
-            "description": "4-week Beginners Bootcamp starting October 6th at 7:30 PM — a structured introduction to Brazilian Jiu-Jitsu",
-            "startDate": "2026-10-06T19:30:00-04:00",
+            "description": "4-week Beginners Bootcamp starting November 3rd at 7:30 PM — a structured introduction to Brazilian Jiu-Jitsu",
+            "startDate": "2026-11-03T19:30:00-05:00",
             "organizer": {
               "@type": "Organization",
               "name": "Clockwork Brazilian Jiu-Jitsu"

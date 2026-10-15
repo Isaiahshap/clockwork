@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import Button from '@/components/ui/Button';
 
 export default function About() {
   return (
@@ -60,12 +61,7 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            <motion.a 
-              href="/about"
-              className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-            >
-              MORE ABOUT OUR COMMUNITY
-            </motion.a>
+            <Button href="/about">MORE ABOUT OUR COMMUNITY</Button>
           </motion.div>
         </div>
       </motion.div>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import Button from '@/components/ui/Button';
 import scheduleData from '@/data/schedule.json';
 import {
   buildMonthData,
@@ -172,22 +173,25 @@ export default function Calendar() {
         </div>
 
         <div className="flex items-center gap-2 md:gap-4">
-          <button
+          <Button
             onClick={goToPreviousMonth}
             disabled={!canGoToPreviousMonth(viewMonth)}
-            className="font-bebas px-3 md:px-6 py-2 text-xs md:text-base bg-white text-black hover:bg-gray-200 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed tracking-wider flex-1 md:flex-none"
+            size="xs"
+            arrow={false}
+            className="flex-1 md:flex-none"
           >
-            <span className="hidden md:inline">← PREVIOUS MONTH</span>
-            <span className="md:hidden">← PREV</span>
-          </button>
-          <button
+            <span className="md:hidden">PREV</span>
+            <span className="hidden md:inline">PREVIOUS MONTH</span>
+          </Button>
+          <Button
             onClick={goToNextMonth}
             disabled={!canGoToNextMonth(viewMonth)}
-            className="font-bebas px-3 md:px-6 py-2 text-xs md:text-base bg-white text-black hover:bg-gray-200 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed tracking-wider flex-1 md:flex-none"
+            size="xs"
+            className="flex-1 md:flex-none"
           >
-            <span className="hidden md:inline">NEXT MONTH →</span>
-            <span className="md:hidden">NEXT →</span>
-          </button>
+            <span className="md:hidden">NEXT</span>
+            <span className="hidden md:inline">NEXT MONTH</span>
+          </Button>
         </div>
       </div>
 

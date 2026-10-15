@@ -2,8 +2,9 @@
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
-import Image from 'next/image';
 import Link from 'next/link';
 
 export default function ContactPage() {
@@ -12,32 +13,11 @@ export default function ContactPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section - 40vh with large text */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork9.webp"
-            alt="Clockwork BJJ Contact"
-            fill
-            priority
-            className="object-cover"
-          />
-          
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-          
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1 
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              CONTACT US
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="CONTACT US"
+          imageSrc="/images/Clockwork9.webp"
+          imageAlt="Clockwork BJJ Contact"
+        />
 
         {/* Main Content Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -323,9 +303,7 @@ export default function ContactPage() {
                   <p className="font-montserrat mb-6">
                     Your first class is on us! Experience Clockwork BJJ firsthand with a free trial class.
                   </p>
-                  <Link href="/free-trial" className="font-bebas inline-block bg-white text-black px-6 py-3 text-lg tracking-wider hover:bg-gray-200 transition-colors duration-200">
-                    START FREE CLASS
-                  </Link>
+                  <Button href="/free-trial" size="sm">START FREE CLASS</Button>
                 </motion.div>
               </motion.div>
             </div>

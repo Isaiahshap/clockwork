@@ -3,6 +3,8 @@
 import { useState, useRef, useEffect } from 'react';
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 
@@ -35,32 +37,11 @@ export default function PrivateTrainingPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section - 40vh with large text */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork15.webp"
-            alt="Clockwork BJJ Private Training"
-            fill
-            priority
-            className="object-cover"
-          />
-          
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-          
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1 
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              PRIVATE TRAINING
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="PRIVATE TRAINING"
+          imageSrc="/images/Clockwork15.webp"
+          imageAlt="Clockwork BJJ Private Training"
+        />
 
         {/* Main Content Section */}
         <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -198,18 +179,10 @@ export default function PrivateTrainingPage() {
               <p className="font-montserrat text-lg mb-8">
                 For more information please fill out the form above or contact us directly.
               </p>
-              <a 
-                href="mailto:info@clockworkbjj.com"
-                className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200 mx-2"
-              >
-                EMAIL US
-              </a>
-              <a 
-                href="tel:+12126750300"
-                className="font-bebas inline-block border border-white px-8 py-4 text-xl tracking-wider hover:bg-white hover:text-black transition-colors duration-200 mx-2"
-              >
-                CALL (212) 675-0300
-              </a>
+              <div className="flex flex-wrap items-center justify-center gap-4">
+                <Button href="mailto:info@clockworkbjj.com">EMAIL US</Button>
+                <Button href="tel:+12126750300" variant="outline">CALL (212) 675-0300</Button>
+              </div>
             </motion.div>
           </div>
         </section>

@@ -2,8 +2,8 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
+import Button from '@/components/ui/Button';
 import Footer from '@/components/layout/Footer';
 
 export default function NotFound() {
@@ -64,24 +64,9 @@ export default function NotFound() {
             transition={{ duration: 0.8, delay: 0.7 }}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center"
           >
-            <Link
-              href="/"
-              className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200 w-full sm:w-auto text-center"
-            >
-              GO HOME
-            </Link>
-            <Link
-              href="/free-trial"
-              className="font-bebas inline-block border border-white px-8 py-4 text-xl tracking-wider hover:bg-white hover:text-black transition-colors duration-200 w-full sm:w-auto text-center"
-            >
-              FREE TRIAL
-            </Link>
-            <Link
-              href="/contact"
-              className="font-bebas inline-block border border-white px-8 py-4 text-xl tracking-wider hover:bg-white hover:text-black transition-colors duration-200 w-full sm:w-auto text-center"
-            >
-              CONTACT US
-            </Link>
+            <Button href="/" className="w-full sm:w-auto">GO HOME</Button>
+            <Button href="/free-trial" className="w-full sm:w-auto">FREE TRIAL</Button>
+            <Button href="/contact" variant="outline" className="w-full sm:w-auto">CONTACT US</Button>
           </motion.div>
         </div>
       </main>

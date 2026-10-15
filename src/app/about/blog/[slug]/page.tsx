@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -88,12 +89,7 @@ export default function BlogPostPage() {
                 <p className="font-montserrat text-red-300 mb-6">
                   {error || 'The blog post you\'re looking for doesn\'t exist.'}
                 </p>
-                <Link 
-                  href="/about/blog" 
-                  className="font-bebas inline-block bg-white text-black px-6 py-3 text-lg tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                >
-                  Back to Blog
-                </Link>
+                <Button href="/about/blog" size="sm">BACK TO BLOG</Button>
               </div>
             </motion.div>
           </div>
@@ -128,8 +124,8 @@ export default function BlogPostPage() {
             <div className="w-full h-full bg-gradient-to-br from-gray-800 to-gray-900"></div>
           )}
           
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/40 to-black" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.35)_70%,rgba(0,0,0,0.7)_100%)]" />
           
           {/* Hero Content */}
           <div className="absolute inset-0 flex items-end">
@@ -329,18 +325,8 @@ export default function BlogPostPage() {
               Experience the precision, technique, and community that define Clockwork BJJ.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link 
-                href="/free-trial" 
-                className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-              >
-                START FREE CLASS
-              </Link>
-              <Link 
-                href="/contact" 
-                className="font-bebas inline-block bg-transparent text-white border border-white px-8 py-4 text-xl tracking-wider hover:bg-white/10 transition-colors duration-200"
-              >
-                CONTACT US
-              </Link>
+              <Button href="/free-trial" variant="solid">START FREE CLASS</Button>
+              <Button href="/contact" variant="outline">CONTACT US</Button>
             </div>
           </motion.div>
         </section>

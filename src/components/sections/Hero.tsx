@@ -1,8 +1,8 @@
 'use client';
 
 import { motion, useScroll, useTransform } from 'framer-motion';
-import Link from 'next/link';
 import Image from 'next/image';
+import Button from '@/components/ui/Button';
 import { useRef } from 'react';
 
 export default function Hero() {
@@ -65,20 +65,14 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="flex flex-col sm:flex-row gap-4 sm:gap-6 items-center justify-center"
+          className="flex flex-col sm:flex-row items-center justify-center gap-8 sm:gap-12"
         >
-          <Link 
-            href="/free-trial" 
-            className="font-bebas inline-block bg-white text-black px-10 py-5 text-2xl tracking-wider hover:bg-gray-200 transition-all duration-300 border-2 border-black w-full sm:w-auto text-center whitespace-nowrap"
-          >
+          <Button href="/free-trial" variant="solid" size="lg" className="w-full sm:w-auto">
             START YOUR FREE TRIAL
-          </Link>
-          <Link 
-            href="/about" 
-            className="font-bebas inline-block bg-black text-white px-10 py-5 text-2xl tracking-wider border-2 border-white hover:bg-white hover:text-black transition-all duration-300 w-full sm:w-auto text-center whitespace-nowrap"
-          >
+          </Button>
+          <Button href="/about" size="lg" className="w-full sm:w-auto">
             LEARN MORE
-          </Link>
+          </Button>
         </motion.div>
       </div>
     </div>

@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
+import Button from '@/components/ui/Button';
 
 // Reorganized nav structure with dropdowns
 const navStructure = [
@@ -150,15 +151,9 @@ export default function Navbar() {
                   650 Broadway, 2nd Floor, NY
                 </a>
                 
-                {/* Free trial CTA - visible on medium screens */}
-                <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <Link href="/free-trial" className="hidden md:flex text-xs font-medium bg-red-600 hover:bg-red-700 text-white px-3 py-0.5 transition-all duration-300 hover:shadow-lg">
-                    START FREE CLASS
-                  </Link>
-                </motion.div>
+                <Button href="/free-trial" variant="red" size="2xs" className="hidden md:inline-flex">
+                  START FREE CLASS
+                </Button>
               </div>
               
               {/* Center - Reviews */}
@@ -388,12 +383,9 @@ export default function Navbar() {
                   )}
                 </div>
               ))}
-              <Link 
-                href="/free-trial" 
-                className="font-bebas bg-white text-black px-5 py-2 hover:bg-gray-200 transition-colors duration-200 tracking-wider text-lg ml-4"
-              >
+              <Button href="/free-trial" variant="solid" size="xs" className="ml-4">
                 FREE TRIAL
-              </Link>
+              </Button>
             </div>
           </div>
           
@@ -615,23 +607,15 @@ export default function Navbar() {
                 damping: 25
               }}
             >
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
+              <Button
+                href="/free-trial"
+                variant="solid"
+                size="lg"
+                className="w-full"
+                onClick={() => setIsOpen(false)}
               >
-                <Link 
-                  href="/free-trial" 
-                  className="font-bebas bg-gradient-to-r from-white to-gray-100 text-black block px-6 py-4 text-2xl tracking-wider hover:from-gray-100 hover:to-white transition-all duration-300 text-center w-full shadow-lg hover:shadow-xl border-2 border-transparent hover:border-white/20"
-                  onClick={() => setIsOpen(false)}
-                >
-                  <motion.span
-                    className="block"
-                    whileHover={{ scale: 1.05 }}
-                  >
-                    FREE TRIAL
-                  </motion.span>
-                </Link>
-              </motion.div>
+                FREE TRIAL
+              </Button>
             </motion.div>
           </div>
         </motion.div>

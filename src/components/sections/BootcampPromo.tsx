@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 export default function BootcampPromo() {
   return (
@@ -28,9 +28,9 @@ export default function BootcampPromo() {
               </div>
             </div>
             <div className="p-8">
-              <h3 className="font-bebas text-2xl mb-4 tracking-wide">OCTOBER BOOTCAMP — STARTS OCTOBER 6TH</h3>
+              <h3 className="font-bebas text-2xl mb-4 tracking-wide">NOVEMBER BOOTCAMP — STARTS NOVEMBER 3RD</h3>
               <p className="font-montserrat mb-6">
-                Join our 4-week Beginners Bootcamp starting October 6th at 7:30 PM:
+                Join our 4-week Beginners Bootcamp starting November 3rd at 7:30 PM:
               </p>
               <ul className="space-y-3 mb-6">
                 <li className="flex items-center">
@@ -58,12 +58,7 @@ export default function BootcampPromo() {
                 </p>
               </div>
               <div className="flex justify-center md:justify-start">
-                <Link
-                  href="/bootcamp"
-                  className="font-bebas inline-block bg-white text-black px-8 py-4 text-lg tracking-wider hover:bg-gray-200 transition-colors duration-200"
-                >
-                  SIGN UP NOW
-                </Link>
+                <Button href="/bootcamp">SIGN UP NOW</Button>
               </div>
             </div>
           </div>

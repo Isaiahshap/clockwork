@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 export default function Style() {
   return (
@@ -130,12 +130,7 @@ export default function Style() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.4 }}
         >
-          <Link 
-            href="/free-trial" 
-            className="font-bebas inline-block bg-white text-black px-10 py-4 text-2xl tracking-wider hover:bg-gray-200 transition-all duration-300"
-          >
-            TRY A FREE CLASS
-          </Link>
+          <Button href="/free-trial" variant="solid" size="lg">TRY A FREE CLASS</Button>
           
           <motion.p 
             className="font-montserrat text-white/70 text-lg mt-6 max-w-2xl mx-auto"

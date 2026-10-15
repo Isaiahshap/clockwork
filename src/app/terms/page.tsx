@@ -1,18 +1,17 @@
-import Link from 'next/link';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+import PageHero from '@/components/sections/PageHero';
+import Button from '@/components/ui/Button';
 
 export default function TermsOfService() {
   return (
     <div className="min-h-screen bg-black">
       <Navbar />
-      {/* Header */}
-      <div className="bg-black text-white pt-48 pb-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-bebas text-5xl md:text-7xl tracking-wider mb-6">TERMS OF SERVICE</h1>
-          <p className="text-white/80 text-xl">Please read these terms carefully before using our services</p>
-        </div>
-      </div>
+      <PageHero
+        title="TERMS OF SERVICE"
+        kicker="LEGAL"
+        subtitle="Please read these terms carefully before using our services"
+      />
 
       {/* Content */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -233,12 +232,7 @@ export default function TermsOfService() {
 
         {/* Navigation */}
         <div className="mt-12 pt-8 border-t border-white/20">
-          <Link 
-            href="/" 
-            className="inline-flex items-center px-6 py-3 bg-white text-black font-semibold tracking-wide hover:bg-white/90 transition-colors"
-          >
-            ← BACK TO HOME
-          </Link>
+          <Button href="/" size="sm">BACK TO HOME</Button>
         </div>
       </div>
       <Footer />

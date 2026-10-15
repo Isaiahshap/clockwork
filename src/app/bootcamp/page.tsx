@@ -3,9 +3,9 @@
 import { useState, useRef, useEffect } from 'react';
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
-import Image from 'next/image';
-import Link from 'next/link';
 
 export default function BootcampPage() {
   const [isSchedulerLoaded, setIsSchedulerLoaded] = useState(false);
@@ -25,32 +25,11 @@ export default function BootcampPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section - 40vh with large text */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork14.webp"
-            alt="Clockwork BJJ Bootcamp"
-            fill
-            priority
-            className="object-cover"
-          />
-          
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-          
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1 
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              BJJ BOOTCAMP
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="BJJ BOOTCAMP"
+          imageSrc="/images/Clockwork14.webp"
+          imageAlt="Clockwork BJJ Bootcamp"
+        />
 
         {/* Main Content Section */}
         <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -65,7 +44,7 @@ export default function BootcampPage() {
               <h2 className="font-bebas text-3xl md:text-4xl mb-6 tracking-wider">4-WEEK BEGINNERS COURSE</h2>
               <p className="font-montserrat text-lg max-w-3xl mx-auto">
                 If you&apos;ve ever thought about trying Brazilian Jiu Jitsu, here&apos;s your chance.
-                Our next 4-week Beginners Course starts Tuesday, October 6th at 7:30 PM — designed specifically for people who are brand new to BJJ.
+                Our next 4-week Beginners Course starts Tuesday, November 3rd at 7:30 PM — designed specifically for people who are brand new to BJJ.
               </p>
             </motion.div>
 
@@ -78,7 +57,7 @@ export default function BootcampPage() {
             >
               <div className="bg-gradient-to-r from-red-900/30 to-orange-900/30 border-2 border-red-500/50 p-8">
                 <div className="text-center">
-                  <h3 className="font-bebas text-3xl md:text-4xl mb-4 tracking-wide">STARTS TUESDAY, OCTOBER 6TH AT 7:30 PM</h3>
+                  <h3 className="font-bebas text-3xl md:text-4xl mb-4 tracking-wide">STARTS TUESDAY, NOVEMBER 3RD AT 7:30 PM</h3>
                   <p className="font-montserrat text-lg mb-6">
                     Register below to secure your spot in our 4-week Beginners Bootcamp.
                   </p>
@@ -280,12 +259,7 @@ export default function BootcampPage() {
               <p className="font-montserrat text-lg mb-8">
                 Questions? Contact us and we&apos;ll be happy to help.
               </p>
-              <Link 
-                href="/contact"
-                className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200"
-              >
-                CONTACT US
-              </Link>
+              <Button href="/contact">CONTACT US</Button>
             </motion.div>
           </div>
         </section>

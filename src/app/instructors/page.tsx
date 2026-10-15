@@ -1,7 +1,7 @@
-import Link from 'next/link';
-import Image from 'next/image';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+import PageHero from '@/components/sections/PageHero';
+import Button from '@/components/ui/Button';
 
 interface InstructorCardProps {
   name: string;
@@ -137,28 +137,12 @@ Outside of Jiu Jitsu, Esther is also the frontwoman of her own band, playing sho
     <div className="min-h-screen bg-black">
       <Navbar />
       
-            {/* Hero Section */}
-      <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-        {/* Hero Background Image */}
-        <Image
-          src="/images/josh.webp"
-          alt="Clockwork BJJ Instructors"
-          fill
-          priority
-          className="object-cover object-center"
-          style={{ objectPosition: 'center 15%' }}
-        />
-        
-        {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/50"></div>
-        
-        {/* Hero Content */}
-        <div className="absolute inset-0 flex items-center justify-center">
-          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center">
-            OUR INSTRUCTORS
-          </h1>
-        </div>
-      </section>
+      <PageHero
+        title="OUR INSTRUCTORS"
+        imageSrc="/images/josh.webp"
+        imageAlt="Clockwork BJJ Instructors"
+        objectPosition="center 15%"
+      />
 
       {/* Content */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -200,18 +184,8 @@ Outside of Jiu Jitsu, Esther is also the frontwoman of her own band, playing sho
               Whether you&apos;re a complete beginner or have some experience, we&apos;ll meet you where you are.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/free-trial"
-                className="inline-flex items-center justify-center px-8 py-4 bg-white text-black font-semibold tracking-wide hover:bg-white/90 transition-colors"
-              >
-                BOOK YOUR FREE TRIAL
-              </Link>
-              <Link
-                href="/schedule"
-                className="inline-flex items-center justify-center px-8 py-4 border border-white text-white font-semibold tracking-wide hover:bg-white hover:text-black transition-colors"
-              >
-                VIEW CLASS SCHEDULE
-              </Link>
+              <Button href="/free-trial">BOOK YOUR FREE TRIAL</Button>
+              <Button href="/schedule" variant="outline">VIEW CLASS SCHEDULE</Button>
             </div>
           </div>
         </div>

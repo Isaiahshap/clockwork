@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 const classTypes = [
   {
@@ -62,12 +62,9 @@ export default function Classes() {
               <div className="p-6">
                 <h3 className="font-bebas text-2xl mb-4 tracking-wide">{classType.title}</h3>
                 <p className="font-montserrat mb-6 text-gray-300">{classType.description}</p>
-                <Link 
-                  href={classType.link}
-                  className="font-bebas inline-block border border-white px-8 py-4 text-xl tracking-wider hover:bg-white hover:text-black transition-colors duration-200 w-full text-center"
-                >
+                <Button href={classType.link} variant="outline" className="w-full">
                   LEARN MORE
-                </Link>
+                </Button>
               </div>
             </motion.div>
           ))}

@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 export default function Contact() {
   return (
@@ -95,18 +95,12 @@ export default function Contact() {
             </div>
             
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link 
-                href="/contact"
-                className="font-bebas inline-block border border-white px-8 py-4 text-xl tracking-wider hover:bg-white hover:text-black transition-colors duration-200 text-center w-full sm:w-auto"
-              >
+              <Button href="/contact" variant="outline" className="w-full sm:w-auto">
                 CONTACT US
-              </Link>
-              <Link 
-                href="/free-trial"
-                className="font-bebas inline-block bg-white text-black px-8 py-4 text-xl tracking-wider hover:bg-gray-200 transition-colors duration-200 text-center w-full sm:w-auto"
-              >
+              </Button>
+              <Button href="/free-trial" className="w-full sm:w-auto">
                 FREE TRIAL
-              </Link>
+              </Button>
             </div>
           </motion.div>
         </div>

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
+import Button from '@/components/ui/Button';
 
 const reviews = [
   {
@@ -167,26 +167,20 @@ export default function Reviews() {
             transition={{ delay: 0.5 }}
           >
             {/* See All Reviews Link */}
-            <Link
-              href="/about/reviews"
-              className="inline-flex items-center gap-3 font-bebas text-xl tracking-wider text-white border-3 border-white px-8 py-4 hover:bg-white hover:text-black transition-all duration-300 group"
-            >
+            <Button href="/about/reviews" variant="outline">
               SEE MORE REVIEWS
-              <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={3}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </Link>
+            </Button>
 
-            {/* Google Review Link */}
-            <a
+            <Button
               href="https://g.page/r/CckcuTRhONc2EBM/review"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 font-bebas text-xl tracking-wider border-3 border-white bg-white text-black px-8 py-4 hover:bg-black hover:text-white transition-all duration-300 group"
             >
-              <Image src="/images/google.png" alt="Google" width={24} height={24} className="w-6 h-6" />
-              REVIEW US ON GOOGLE
-            </a>
+              <span className="inline-flex items-center gap-3">
+                <Image src="/images/google.png" alt="" width={24} height={24} className="h-6 w-6" />
+                REVIEW US ON GOOGLE
+              </span>
+            </Button>
           </motion.div>
         </div>
       </div>

@@ -1,9 +1,10 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
-import Link from 'next/link';
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageHero from "@/components/sections/PageHero";
+import Button from "@/components/ui/Button";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 
@@ -189,32 +190,11 @@ export default function AdultClassesPage() {
     <>
       <Navbar />
       <main>
-        {/* Hero Section - 40vh with large text */}
-        <section className="relative h-[40vh] w-full overflow-hidden" style={{ marginTop: 'var(--navbar-height)' }}>
-          {/* Hero Background Image */}
-          <Image
-            src="/images/Clockwork5.webp"
-            alt="Clockwork BJJ Adult Classes"
-            fill
-            priority
-            className="object-cover"
-          />
-
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
-
-          {/* Hero Content */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <motion.h1
-              className="font-bebas text-5xl md:text-7xl lg:text-8xl text-white tracking-wider text-center"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              ADULT CLASSES
-            </motion.h1>
-          </div>
-        </section>
+        <PageHero
+          title="ADULT CLASSES"
+          imageSrc="/images/Clockwork5.webp"
+          imageAlt="Clockwork BJJ Adult Classes"
+        />
 
         {/* Main Content Section */}
         <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -367,28 +347,13 @@ export default function AdultClassesPage() {
             >
               <h3 className="font-bebas text-2xl md:text-3xl mb-6 tracking-wider">READY TO DROP IN?</h3>
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-                <button
-                  onClick={openModal}
-                  className="font-montserrat bg-blue-600 text-white px-8 py-4 hover:bg-blue-700 transition-all duration-300 text-lg font-medium tracking-wide"
-                >
-                  SCHEDULE A DROP IN CLASS
-                </button>
+                <Button onClick={openModal}>SCHEDULE A DROP IN CLASS</Button>
               </div>
 
               <h3 className="font-bebas text-2xl md:text-3xl mb-4 tracking-wider">NEED MORE INFO?</h3>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link
-                  href="/faq"
-                  className="font-montserrat bg-transparent border-2 border-white text-white px-8 py-3 hover:bg-white hover:text-black transition-all duration-300 text-lg font-medium"
-                >
-                  VIEW FAQ
-                </Link>
-                <Link
-                  href="/contact"
-                  className="font-montserrat bg-white text-black px-8 py-3 hover:bg-gray-200 transition-all duration-300 text-lg font-medium"
-                >
-                  CONTACT US
-                </Link>
+                <Button href="/faq" variant="outline">VIEW FAQ</Button>
+                <Button href="/contact">CONTACT US</Button>
               </div>
             </motion.div>
 
