@@ -14,7 +14,7 @@ export default function BootcampBanner() {
       >
         <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-4 text-center">
           <p className="font-bebas text-sm md:text-base lg:text-lg text-white/90 tracking-wide">
-            <span className="block md:inline">NOVEMBER BOOTCAMP STARTS NOVEMBER 3RD</span>
+            <span className="block md:inline">JANUARY BOOTCAMP STARTS JANUARY 12TH · WEEKENDS JANUARY 16TH</span>
           </p>
           <Button href="/bootcamp" variant="red" size="xs">
             SIGN UP NOW

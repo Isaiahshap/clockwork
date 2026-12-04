@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function Marquee() {
   const messages = [
-    "🔥 NOVEMBER BOOTCAMP STARTS NOVEMBER 3RD",
+    "🔥 JANUARY BOOTCAMP STARTS JANUARY 12TH · WEEKENDS JANUARY 16TH",
     "NO EGO ZONE • ALL LEVELS WELCOME",
     "FREE TRIAL CLASS AVAILABLE",
     "650 BROADWAY • NOHO, NYC",

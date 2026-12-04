@@ -44,7 +44,7 @@ export default function BootcampPage() {
               <h2 className="font-bebas text-3xl md:text-4xl mb-6 tracking-wider">4-WEEK BEGINNERS COURSE</h2>
               <p className="font-montserrat text-lg max-w-3xl mx-auto">
                 If you&apos;ve ever thought about trying Brazilian Jiu Jitsu, here&apos;s your chance.
-                Our next 4-week Beginners Course starts Tuesday, November 3rd at 7:30 PM — designed specifically for people who are brand new to BJJ.
+                Our next 4-week Beginners Course is an 8-class program for 14 people only — built for people who are brand new to BJJ.
               </p>
             </motion.div>
 
@@ -57,10 +57,24 @@ export default function BootcampPage() {
             >
               <div className="bg-gradient-to-r from-red-900/30 to-orange-900/30 border-2 border-red-500/50 p-8">
                 <div className="text-center">
-                  <h3 className="font-bebas text-3xl md:text-4xl mb-4 tracking-wide">STARTS TUESDAY, NOVEMBER 3RD AT 7:30 PM</h3>
-                  <p className="font-montserrat text-lg mb-6">
-                    Register below to secure your spot in our 4-week Beginners Bootcamp.
+                  <h3 className="font-bebas text-3xl md:text-4xl mb-4 tracking-wide">JANUARY STARTS</h3>
+                  <p className="font-montserrat text-lg mb-8">
+                    Two groups, same 4-week course. 8 classes, 8 hours, $325. Limited to 14 people.
                   </p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left mb-8">
+                    <div className="bg-black/30 border border-white/15 p-6">
+                      <p className="font-montserrat text-xs uppercase tracking-[0.2em] text-white/55 mb-2">Weeknights</p>
+                      <h4 className="font-bebas text-2xl tracking-wide">Tuesday, January 12th</h4>
+                      <p className="font-montserrat text-white/80 mt-2">7:30–8:30 PM</p>
+                      <p className="font-montserrat text-sm text-white/65 mt-1">Tuesdays &amp; Thursdays</p>
+                    </div>
+                    <div className="bg-black/30 border border-white/15 p-6">
+                      <p className="font-montserrat text-xs uppercase tracking-[0.2em] text-white/55 mb-2">Weekends</p>
+                      <h4 className="font-bebas text-2xl tracking-wide">Saturday, January 16th</h4>
+                      <p className="font-montserrat text-white/80 mt-2">3:00–4:00 PM</p>
+                      <p className="font-montserrat text-sm text-white/65 mt-1">Saturdays &amp; Sundays</p>
+                    </div>
+                  </div>
                   <div className="flex justify-center">
                     <div className="inline-flex items-center bg-white/10 px-6 py-3 border border-white/20">
                       <svg className="w-6 h-6 mr-3 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
@@ -94,7 +108,7 @@ export default function BootcampPage() {
                       <div>
                         <h4 className="font-bebas text-xl mb-2">8 SMALL-GROUP CLASSES</h4>
                         <p className="font-montserrat text-white/80">
-                          Attend classes twice a week (Tuesdays & Thursdays at 7:30 PM) for a comprehensive introduction to BJJ.
+                          Eight hours across four weeks. Weeknights meet Tuesdays and Thursdays, 7:30–8:30 PM, starting January 12th. Weekends meet Saturdays and Sundays, 3:00–4:00 PM, starting January 16th.
                         </p>
                       </div>
                     </div>
@@ -107,9 +121,9 @@ export default function BootcampPage() {
                         <span className="text-green-500 text-xl">✓</span>
                       </div>
                       <div>
-                        <h4 className="font-bebas text-xl mb-2">FREE BJJ GI UNIFORM</h4>
+                        <h4 className="font-bebas text-xl mb-2">14 PEOPLE ONLY</h4>
                         <p className="font-montserrat text-white/80">
-                          Receive a brand-new uniform valued at $150 — yours to keep and use throughout your BJJ journey.
+                          Each group is capped at 14 so you get a focused introduction, with room to ask questions and repeat the basics.
                         </p>
                       </div>
                     </div>
@@ -124,7 +138,7 @@ export default function BootcampPage() {
                       <div>
                         <h4 className="font-bebas text-xl mb-2">STRUCTURED CURRICULUM</h4>
                         <p className="font-montserrat text-white/80">
-                          Learn through our step-by-step introduction to BJJ fundamentals, designed specifically for beginners.
+                          Learn foundational moves and positions in jiu jitsu, plus realistic self-defense, in a step-by-step introduction built for beginners.
                         </p>
                       </div>
                     </div>
@@ -136,7 +150,7 @@ export default function BootcampPage() {
                 <div className="bg-zinc-800/50 p-6 border border-zinc-700 mb-8">
                   <div className="text-center mb-4">
                     <h4 className="font-bebas text-2xl mb-2">ONLY</h4>
-                    <p className="font-montserrat font-bold text-2xl text-white">$320 — everything included.</p>
+                    <p className="font-montserrat font-bold text-2xl text-white">$325 — 8 classes, 8 hours.</p>
                   </div>
                   <p className="font-montserrat text-white/80 text-center">
                     This is the fastest, most beginner-friendly way to get started — and we keep the group small so you&apos;ll get plenty of personal attention.
